@@ -98,6 +98,9 @@ This is an educational, non-commercial project. Sources, attribution and notes o
 ## Team
 
 - Karim Mohamed Abd El Mohsen
-- [Add teammates here]
+- Mohamed Khaled Mohamed
+- Abdullah Mamdouh Abdullah
+- Yousif Mohamed Samir
+- Shady Wael Medhat
 
-Supervised by [Instructor name], [University / Faculty].
+Supervised by D.Sabry , Modern Academy For Engineering And Technology.
