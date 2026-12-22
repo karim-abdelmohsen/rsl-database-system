@@ -103,4 +103,4 @@ This is an educational, non-commercial project. Sources, attribution and notes o
 - Yousif Mohamed Samir
 - Shady Wael Medhat
 
-Supervised by D.Sabry , Modern Academy For Engineering And Technology.
+Supervised by Dr.Sabry , Modern Academy For Engineering And Technology.
